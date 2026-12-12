@@ -29,11 +29,13 @@ jobs:
 
       - name: Create Release Pull Request or Publish
         id: changesets
-        uses: changesets/action@v1
+        # Changesets CLI v3 と組み合わせるには v2 が必要。
+        # v1 は publish の標準出力の "New tag:" 行でリリースを判定するが、CLI v3 はこの行を出さない。
+        # v2 は CLI v3 が CHANGESETS_OUTPUT に書き出す結果を読んでタグ push と GitHub Release を作成する。
+        # github-token はデフォルトで github.token が使われる。
+        uses: changesets/action@v2
         with:
-          title: "chore: version packages"
-          commit: "chore: version packages"
-          version: pnpm changeset version
-          publish: pnpm changeset publish
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          pr-title: "chore: version packages"
+          commit-message: "chore: version packages"
+          version-script: pnpm changeset version
+          publish-script: pnpm changeset publish
