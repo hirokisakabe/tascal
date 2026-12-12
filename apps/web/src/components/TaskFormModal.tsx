@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useCategories } from "../hooks/useCategories";
 import { useCreateTask } from "../hooks/useTasks";
 import { ModalWrapper } from "./ModalWrapper";
+import { inputClassName } from "../constants/form";
 
 type TaskFormModalProps = {
   open: boolean;
@@ -69,7 +70,7 @@ export function TaskFormModal({
             type="text"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+            className={inputClassName}
             autoFocus
             required
           />
@@ -86,7 +87,7 @@ export function TaskFormModal({
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             rows={3}
-            className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+            className={inputClassName}
           />
         </div>
         {categories.length > 0 && (
@@ -101,7 +102,7 @@ export function TaskFormModal({
               id="task-category"
               value={categoryId}
               onChange={(e) => setCategoryId(e.target.value)}
-              className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+              className={inputClassName}
             >
               <option value="">カテゴリなし</option>
               {categories.map((cat) => (

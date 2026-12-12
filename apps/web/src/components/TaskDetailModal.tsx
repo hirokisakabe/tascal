@@ -4,6 +4,7 @@ import { useCategories } from "../hooks/useCategories";
 import { useUpdateTask, useDeleteTask } from "../hooks/useTasks";
 import { DatePicker } from "./DatePicker";
 import { ModalWrapper } from "./ModalWrapper";
+import { inputClassName } from "../constants/form";
 
 type TaskDetailModalProps = {
   open: boolean;
@@ -93,7 +94,7 @@ export function TaskDetailModal({
             type="text"
             value={title}
             onChange={(e) => setTitle(e.target.value)}
-            className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+            className={inputClassName}
             required
           />
         </div>
@@ -109,7 +110,7 @@ export function TaskDetailModal({
             value={description}
             onChange={(e) => setDescription(e.target.value)}
             rows={3}
-            className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+            className={inputClassName}
           />
         </div>
         <div>
@@ -133,7 +134,7 @@ export function TaskDetailModal({
               id="detail-category"
               value={categoryId}
               onChange={(e) => setCategoryId(e.target.value)}
-              className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+              className={inputClassName}
             >
               <option value="">カテゴリなし</option>
               {categories.map((cat) => (
