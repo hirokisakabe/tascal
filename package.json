@@ -18,15 +18,15 @@
   },
   "pnpm": {
     "overrides": {
-      "@storybook/addon-ondevice-actions": "10.5.1",
-      "@storybook/addon-ondevice-controls": "10.5.1",
-      "@storybook/react": "10.5.1",
-      "@storybook/react-dom-shim": "10.5.1",
-      "@storybook/react-native": "10.5.1",
-      "@storybook/react-native-theming": "10.5.1",
-      "@storybook/react-native-ui": "10.5.1",
-      "@storybook/react-native-ui-common": "10.5.1",
-      "storybook": "10.5.1"
+      "@storybook/addon-ondevice-actions": "10.7.3",
+      "@storybook/addon-ondevice-controls": "10.7.3",
+      "@storybook/react": "10.6.10",
+      "@storybook/react-dom-shim": "10.6.10",
+      "@storybook/react-native": "10.7.3",
+      "@storybook/react-native-theming": "10.7.3",
+      "@storybook/react-native-ui": "10.7.3",
+      "@storybook/react-native-ui-common": "10.7.3",
+      "storybook": "10.6.10"
     },
     "onlyBuiltDependencies": [
       "esbuild"
@@ -35,14 +35,14 @@
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
     "@eslint/js": "^9.25.1",
-    "concurrently": "^9.1.2",
+    "concurrently": "^9.2.5",
     "eslint": "^9.25.1",
     "globals": "^16.0.0",
     "knip": "^6.4.0",
     "prettier": "^3.5.3",
-    "tsx": "^4.19.4",
+    "tsx": "^4.21.0",
     "typescript": "^6.0.2",
     "typescript-eslint": "^8.58.2",
-    "vitest": "^4.1.0"
+    "vitest": "^4.1.12"
   }
 }

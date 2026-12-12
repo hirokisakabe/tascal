@@ -72,7 +72,7 @@ beforeAll(async () => {
 
 async function expectSafeSession(response: Response) {
   expect(response.ok).toBe(true);
-  expect(response.headers.get("cache-control")).toBe("private, no-store");
+  expect(response.headers.get("cache-control")).toBe("no-store");
 
   const body = (await response.json()) as {
     user: { email: string };
