@@ -14,9 +14,8 @@ function maskEmail(email: string): string {
 }
 
 export function createPublicSessionPlugin() {
-  return customSession(({ user, session }, ctx) => {
-    ctx.setHeader("Cache-Control", "private, no-store");
-
+  // get-session は better-auth 本体が Cache-Control: no-store を付与する
+  return customSession(({ user, session }) => {
     return Promise.resolve({
       user,
       session: {

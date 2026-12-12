@@ -49,11 +49,11 @@
     "@react-native-community/datetimepicker": "8.4.4",
     "@react-native-community/slider": "5.0.1",
     "@gorhom/bottom-sheet": "^5.2.14",
-    "@storybook/addon-ondevice-controls": "10.5.1",
-    "@storybook/addon-ondevice-actions": "10.5.1",
-    "@storybook/react-native": "10.5.1",
+    "@storybook/addon-ondevice-controls": "10.7.3",
+    "@storybook/addon-ondevice-actions": "10.7.3",
+    "@storybook/react-native": "10.7.3",
     "react-native-svg": "15.12.1",
-    "storybook": "10.6.2"
+    "storybook": "10.6.10"
   },
   "devDependencies": {
     "@testing-library/react-native": "^13.3.3",
