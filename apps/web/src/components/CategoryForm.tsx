@@ -1,6 +1,7 @@
 import { useId, useState } from "react";
 import type { CategoryColor } from "../types/category";
 import { ColorPicker } from "./ColorPicker";
+import { inputClassName } from "../constants/form";
 
 type CategoryFormProps = {
   initialName?: string;
@@ -42,7 +43,7 @@ export function CategoryForm({
           value={name}
           onChange={(e) => setName(e.target.value)}
           maxLength={255}
-          className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+          className={inputClassName}
           placeholder="例: 仕事、プライベート"
         />
       </div>

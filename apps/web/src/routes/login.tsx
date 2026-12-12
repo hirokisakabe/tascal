@@ -2,6 +2,7 @@ import { createFileRoute, redirect, useNavigate } from "@tanstack/react-router";
 import { useState } from "react";
 import { authClient } from "../auth-client";
 import { LoadingScreen } from "../components/LoadingScreen";
+import { inputClassName } from "../constants/form";
 
 export const Route = createFileRoute("/login")({
   beforeLoad: async () => {
@@ -66,7 +67,7 @@ function LoginPage() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
-              className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+              className={inputClassName}
             />
           </div>
           <div>
@@ -82,7 +83,7 @@ function LoginPage() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               required
-              className="w-full rounded-md border border-border px-3 py-2 text-sm focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary"
+              className={inputClassName}
             />
           </div>
           {error && (
