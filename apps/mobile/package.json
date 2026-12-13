@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
-    "@react-navigation/native": "^7.1.8",
+    "@react-navigation/native": "^7.5.3",
     "@tascal/design-tokens": "workspace:*",
     "@tascal/shared": "workspace:*",
     "@tanstack/react-query": "^5.99.0",
